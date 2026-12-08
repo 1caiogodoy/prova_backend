@@ -1,4 +1,4 @@
-<!-- Autor: Caio de Godoy Araújo -->
+# AUTOR: CAIO DE GODOY ARAÚJO
 # API REST – Biblioteca
 
 API em **Python + Flask + SQLite** com **Blueprints** e autenticação **JWT** (`flask-jwt-extended`).
