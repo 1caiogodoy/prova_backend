@@ -48,21 +48,4 @@ Códigos usados: 200, 201, 400 (validação), 401 (sem token/login inválido), 4
 
 ## Roteiro de testes (Postman / Thunder Client)
 
-| # | Requisição | Body (JSON) | Esperado |
-|---|---|---|---|
-| 1 | POST `/autores` | `{"nome":"Machado de Assis","nacionalidade":"Brasileira"}` | 201 |
-| 2 | GET `/autores` | – | 200 |
-| 3 | GET `/autores/1` | – | 200 |
-| 4 | PUT `/autores/1` | `{"nome":"Machado de Assis","nacionalidade":"Brasil"}` | 200 |
-| 5 | DELETE `/autores/<id sem livros>` | – | 200 (com livros: 409) |
-| 6 | POST `/livros` (token admin) | `{"titulo":"Dom Casmurro","ano":1899,"autor_id":1}` | 201 |
-| 7 | GET `/livros` | – | 200 com autor aninhado |
-| 8 | PUT `/livros/1` (token admin) | `{"titulo":"Dom Casmurro","ano":1900,"autor_id":1}` | 200 |
-| 9 | DELETE `/livros/1` (token admin) | – | 200 |
-| 10 | POST `/cadastro` | `{"nome":"Ana","email":"ana@email.com","senha":"123456"}` | 201 |
-| 11 | POST `/login` | `{"email":"ana@email.com","senha":"123456"}` | 200 + `access_token` |
-| 12 | GET `/perfil` com token | – | 200 |
-| 13 | GET `/perfil` sem token | – | 401 |
-| 14 | POST `/livros` com token de `ana` | body do #6 | 403 |
-| 15 | POST `/livros` com token do admin | body do #6 | 201 |
-| 16 | GET `/livros/999` | – | 404 |
+### Todos estão disponíveis na pasta de evidências!
