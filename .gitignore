@@ -1,0 +1,6 @@
+# Autor: Caio de Godoy Araújo
+venv/
+__pycache__/
+*.pyc
+biblioteca.db
+.env
